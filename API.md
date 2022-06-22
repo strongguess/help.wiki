@@ -18,7 +18,7 @@ If they only provided a username without an email, we create a pseudo email for 
 Get all questions the auth'd user has created or participated in.
 
 ### rpc('get_question', { username, qid })
-Lookup a questions current state.
+Lookup a question's current state.
 
 ### rpc('get_transactions', ( username, qid })
 Lookup an anonymized view of a question's transaction history.
