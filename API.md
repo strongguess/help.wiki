@@ -6,6 +6,10 @@ Main functions to cover:
 
 ### Login
 
+This takes an email & password and returns a signed JWT.
+
+If they only provided a username without an email, we create a pseudo email for them `email_for__{username}@strongguess.com`.
+
 ----
 
 ## Interacting w/ markets
