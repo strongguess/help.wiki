@@ -10,17 +10,12 @@ When a market is first created, you need to seed the AMM with some initial liqui
 
 The more liquidity in a market, the more it can absorb people's bets, and the more they can earn from predicting correctly.
 
----
-
-## *Below is not implemented yet:*
-
----
-
 ### At any time, the creator or anyone else can add more liquidity to a question.
 
-1. Go to a particular question page and at the top, find where it says "seeded with $x".
-2. If you are logged in, but have not contributed any liquidity to this question, you should see a button "Add more".
-3. If you have already contributed liquidity to this question, you should see a button "Adjust".
+1. Go to a particular question page and at the top, find where it says `seeded with $x`.
+2. If you are logged in, but have not contributed any liquidity to this question, you should see a button `Add`.
+3. If you have already contributed liquidity to this question, you should see a button `Adjust`. 
+    - Then next to `Contributed so far: $x`, there should be a new button `Withdraw` that lets you switch between Withdraw & Add modes.
 4. If you are not logged in, no button is shown.
 
 ### Adding Liquidity
@@ -44,7 +39,7 @@ This means that if a question is exactly 50% odds, you will be able to remove al
 This table shows how much liquidity is still removable from a pool, given particular market odds.
 
 | **Market Odds** | **Liquidity Remaining** |
-|-----------------|-------------------------|
+| --------------- | ----------------------- |
 | 6.7%            | 10%                     |
 | 15.9%           | 25%                     |
 | 29.3%           | 50%                     |
