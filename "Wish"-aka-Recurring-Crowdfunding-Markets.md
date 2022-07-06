@@ -1,39 +1,86 @@
+
 > _**Status:**_ Draft. Not implemented. Feedback appreciated.
+
+## Summary
 
 If you wish for something to happen, you can use a Recurring Crowdfunding Market.
 
 This lets you, and everyone else, contribute funds together to **_incentivize any event_**.
 
+## Background
+
+With a standard binary prediction market, you can ask "Will X happen by Y date?" and subsidize it by adding liquidity.
+
+This creates an incentive for people to first purchase YES and then personally make X happen.
+
+This works ok, but has a number of shortcomings:
+
+1\) Anyone can also buy NO, which gives them an incentive to _prevent_ X from happening.
+
+2\) **If X doesn't happen by Y date, what's the subsidizer to do?**
+
+They still want it to happen...
+
+They _could_ create a new market, with a new Y chosen even further out.
+
+For example, if the original market set Y to 7 days out, market2 could set y2 another 7 days out (14 from the original).
+
+Market3's y3 could be 21 days, and so on.
+
+That could work, albeit a bit annoying to do manually.
+
+**But what about the subsidy...?**
+
+Does it need to be re-contributed every time?
+
+## Solution
+
+Ideally, all the liquidity from market 1 would roll over into market 2, then 3, and so on.
+
+In other words, when the creator made the initial market, let's say they were happy to provide a $100 subsidy.
+
+Ideally, that same $100 is still available for market 2 & 3 and so on, without them needing to pay an additional $100 each week.
+
+This becomes a growing pot of money, which anyone can add into ("I also wish X would happen").
+
+And then anyone else can say "I bet YES will happen in the next Y period", where Y is set by the liquidity providers.
+
+Significantly, **there's not a `Buy NO` function available**. People only make money if/when the event happens, not when it doesn't happen.
+
+And if someone bets `YES`, but the event doesn't happen within the interval, their USD used to buy YES can automatically convert into additional liquidity, to further grow the pot for future predictors to win.
+
+This mechanism lets anyone put in funds if they want something to happen, and anyone earn profit by correctly predicting that it's soon to be fulfilled. All pseudonymously.
+
+## Reporting Abuse
+
+Don't use this to wish harm on anyone. It will be removed and funds lost.
+
 ## Inputs
 
 1. Event `description`: multiline string, 4 rows
 2. Initial `contribution`: usd [1¢,)
-3. Prediction `resolution`: days (1h, 90d)
+3. `fulfillment` period: days (1h, 90d)
 
 You just created a Recurring Prediction Market.
 
-## What is this good for?
+## Functions
 
 1. **"I _wish_ someone would make X happen"**: add `Liquidity` usd.
 2. **"I bet X _will_ happen"**: buy `YES` tokens with usd.
 
 Both are pseudonymous.
 
-## Resolving
+## Fulfillment
 
-At any time, the creator can `Resolve` the market, locking it.
+At any time, the creator can mark the market `Fulfilled`, locking it.
 
-**All YES tokens bought within the _resolution period_ pay out $1 each.**
+**All YES tokens bought within the _fulfillment period_ pay out $1 each.**
 
-- The resolution period is a continuously moving target.
+- The fulfillment period is a continuously moving target.
 
 **Expired YES purchases _automatically_ convert into additional liquidity.**
 
-This way, the pot is always growing. Anyone can _attempt to claim_ it by betting that it will happen within the `resolution period`. But if the event doesn't happen, their prediction adds more to the pot.
-
-## Reporting Abuse
-
-Don't use this to wish harm on anyone. It will be removed and funds lost.
+This way, the pot is always growing. Anyone can _attempt to claim_ it by betting that it will be fulfilled within the current `fulfillment period`. If it's not, their prediction adds more to the pot.
 
 ## Math Details
 
