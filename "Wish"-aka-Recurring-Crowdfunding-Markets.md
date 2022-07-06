@@ -1,4 +1,3 @@
-
 > _**Status:**_ Draft. Not implemented. Feedback appreciated.
 
 ## Summary
@@ -29,9 +28,7 @@ Market3's y3 could be 21 days, and so on.
 
 That could work, albeit a bit annoying to do manually.
 
-**But what about the subsidy...?**
-
-Does it need to be re-contributed every time?
+**But what about the subsidy...?** Does it need to be re-contributed every time?
 
 ## Solution
 
@@ -59,7 +56,7 @@ Don't use this to wish harm on anyone. It will be removed and funds lost.
 
 1. Event `description`: multiline string, 4 rows
 2. Initial `contribution`: usd [1¢,)
-3. `fulfillment` period: days (1h, 90d)
+3. Fulfillment `resolution`: days (1h, 90d)
 
 You just created a Recurring Prediction Market.
 
@@ -74,13 +71,14 @@ Both are pseudonymous.
 
 At any time, the creator can mark the market `Fulfilled`, locking it.
 
-**All YES tokens bought within the _fulfillment period_ pay out $1 each.**
+**All YES tokens bought within the current _fulfillment period_ pay out $1 each.**
 
-- The fulfillment period is a continuously moving target.
+- The fulfillment period is a continuously moving target:  
+  `now() - resolution`
 
 **Expired YES purchases _automatically_ convert into additional liquidity.**
 
-This way, the pot is always growing. Anyone can _attempt to claim_ it by betting that it will be fulfilled within the current `fulfillment period`. If it's not, their prediction adds more to the pot.
+This way, the pot is always growing. Anyone can _attempt to claim_ it by betting that it will be fulfilled within the current fulfillment period. If it's not, their prediction adds more to the pot.
 
 ## Math Details
 
@@ -163,3 +161,12 @@ function acquired(liq, prev_lmsr_y, prev_lmsr_n, usd) =>
     ) * liq
   + usd
 ```
+
+## Current State
+
+When looking at a market, I want to know:
+
+1. How much `Y$` (profit) is currently available to buy?
+2. What % of the liquidity is currently bought up by `YES` bets?
+3. How long has the market been going?
+4. What is the history of `Liquidity` additions & `YES` purchases?
