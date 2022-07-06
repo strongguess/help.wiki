@@ -1,5 +1,3 @@
-# Adjusting Liquidity
-
 > Market liquidity is "the extent to which an asset can be bought or sold at the current market price, without impacting its value."
 
 All markets, including prediction markets, require liquidity to function.
