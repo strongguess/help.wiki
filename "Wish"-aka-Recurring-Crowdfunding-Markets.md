@@ -1,7 +1,3 @@
-# Wish Market
-
-## aka "Recurring Crowdfunding Market"
-
 > _**Status:**_ Draft. Not implemented. Feedback appreciated.
 
 If you wish for something to happen, you can use a Recurring Crowdfunding Market.
