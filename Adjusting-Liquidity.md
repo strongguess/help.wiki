@@ -10,7 +10,7 @@ The more liquidity in a market, the more it can absorb people's bets, and the mo
 
 ### At any time, the creator or anyone else can add more liquidity to a question.
 
-1. Go to a particular question page and at the top, find where it says `seeded with $x`.
+1. Go to a particular question page and at the top, find where it says `liquidity $x`.
 2. If you are not logged in, no button is shown.
 3. If you are logged in, but have not contributed any liquidity to this question, you should see a button `Add`.
 4. If you have already contributed liquidity to this question, you should see a button `Adjust`. 
