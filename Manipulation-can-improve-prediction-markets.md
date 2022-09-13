@@ -1,0 +1,8 @@
+From https://www.overcomingbias.com/2012/07/prediction-markets-fail-to-mooch.html#comment-594294788: 
+<img width="979" alt="image" src="https://user-images.githubusercontent.com/104659160/189874453-5b5a4907-8db1-4e37-a1c2-e8555af6fe69.png">
+
+That full link is to https://marginalrevolution.com/marginalrevolution/2008/10/manipulation-of.html. Excerpted:
+
+> This supports Robin Hanson’s and Ryan Oprea’s finding that [manipulation can improve (!) prediction markets](http://hanson.gmu.edu/biashelp.pdf) – the reason is that manipulation offers informed investors a free lunch.  In a stock market, for example, when you buy (thinking the price will rise) someone else is selling (presumably thinking the price will fall) so if you do not have inside information you should not expect an above normal profit from your trade.  But a manipulator sells and buys based on reasons other than expectations and so offers other investors a greater than normal return.  The more manipulation, therefore, the greater the expected profit from betting according to rational expectations.
+>
+> An even more important lesson is that prediction markets have truly arrived when people think they are worth manipulating.  Notice that the manipulator probably doesn’t care about changing the market prediction per se.  Instead, a manipulator willing to bet hundreds of thousands to change the prediction of a McCain win must think that the prediction will actually affect the outcome.  And if people think prediction markets are this important then can [decision markets](http://hanson.gmu.edu/impolite.pdf) be far behind?
